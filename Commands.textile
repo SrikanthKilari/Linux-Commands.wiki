@@ -8,6 +8,7 @@
 * * * * cat -n - show line numbers
 * * * cat test1.txt >> test2.txt - append from test2 to test1
 * * *  ls -LS > text.txt - copy previous results
+
 ![image](https://github.com/SrikanthKilari/Linux-Commands/assets/45713731/c96fa525-f11c-4d4f-b4fc-1946fe9ed818)
 
 
